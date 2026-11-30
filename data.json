@@ -1,10 +1,10 @@
 {
- "fetched_at": "30/11/2569 19:09",
+ "fetched_at": "01/12/2569 02:55",
  "range": {
-  "from": "09/11/2569",
-  "to": "30/11/2569"
+  "from": "10/11/2569",
+  "to": "01/12/2569"
  },
- "total": 130,
+ "total": 121,
  "requests": 33,
  "items": [
   {
@@ -212,28 +212,6 @@
     "จัดกิจกรรม",
     "ภาพลักษณ์",
     "สร้างการรับรู้"
-   ]
-  },
-  {
-   "pid": "69109366943",
-   "dept": "สำนักงานปลัดกระทรวงพาณิชย์",
-   "title": "ประกวดราคาจ้างจัดกิจกรรมส่งเสริมภาพลักษณ์และประชาสัมพันธ์ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "25/11/2569",
-   "date_end": "30/11/2569",
-   "budget": 10000000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69109366943",
-   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
-   "matched_keywords": [
-    "ประชาสัมพันธ์",
-    "จัดกิจกรรม"
-   ],
-   "score": 8,
-   "fit": "เหมาะมาก",
-   "hits": [
-    "ประชาสัมพันธ์",
-    "จัดกิจกรรม",
-    "ภาพลักษณ์"
    ]
   },
   {
@@ -507,6 +485,27 @@
    ]
   },
   {
+   "pid": "69119407882",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมสร้างสรรค์เพื่อเผยแพร่ผลงานผู้ประกอบการสร้างสรรค์ที่เข้าร่วมโครงการและสร้างโอกาสทางธุรกิจ ภายใต้แนวคิด 5 Senses of Thai Creative SMEs ใน 4 ภูมิภาค ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "30/11/2569",
+   "date_end": "",
+   "budget": 46500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119407882&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่",
+    "จัดกิจกรรม"
+   ],
+   "score": 4,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "เผยแพร่",
+    "จัดกิจกรรม"
+   ]
+  },
+  {
    "pid": "69109246007",
    "dept": "องค์การบริหารส่วนจังหวัดชลบุรี",
    "title": "ประกวดราคาจ้างโครงการจัดกิจกรรมส่งเสริมการท่องเที่ยวเพื่อสร้างประสบการณ์ทรงคุณค่าและมุ่งสู่ความยั่งยืนผ่านกิจกรรม Chonburi Lighting In The Park ๒๐๒๗ กำหนดจัดงานระหว่างวันที่ ๑๙ - ๒๓ กุมภาพันธ์ ๒๕๗๐ ณ สวนสาธารณะเฉลิมพระเกียรติราชินี ๖๐ พรรษา อำเภอเมืองชลบุรี จังหวัดชลบุรี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -707,25 +706,6 @@
    "fit": "น่าสนใจ",
    "hits": [
     "คอนเทนต์"
-   ]
-  },
-  {
-   "pid": "69119250423",
-   "dept": "กรุงเทพมหานคร",
-   "title": "ประกวดราคาจ้างเหมาดำเนินการกิจกรรมประชาสัมพันธ์เมืองสะดวก ปลอดภัย ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "25/11/2569",
-   "date_end": "30/11/2569",
-   "budget": 8000000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119250423",
-   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
-   "matched_keywords": [
-    "ประชาสัมพันธ์"
-   ],
-   "score": 3,
-   "fit": "น่าสนใจ",
-   "hits": [
-    "ประชาสัมพันธ์"
    ]
   },
   {
@@ -958,44 +938,6 @@
    ]
   },
   {
-   "pid": "69119061376",
-   "dept": "จังหวัดตราด โดยอำเภอแหลมงอบ",
-   "title": "ประกวดราคาจ้างโครงการยกระดับการประชาสัมพันธ์การท่องเที่ยวสู่นานาชาติ กิจกรรมหลัก วันวีรกรรมทหารเรือไทยในยุทธนาวีที่เกาะช้าง ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "09/11/2569",
-   "date_end": "",
-   "budget": 1748000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119061376&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
-   "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "ประชาสัมพันธ์"
-   ],
-   "score": 3,
-   "fit": "น่าสนใจ",
-   "hits": [
-    "ประชาสัมพันธ์"
-   ]
-  },
-  {
-   "pid": "69109356480",
-   "dept": "การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย",
-   "title": "ประกวดราคาจ้างบริการเพื่อทำงานประชาสัมพันธ์ ประจำปี 2570 เขื่อนสิรินธร เริ่มตั้งแต่วันที่ 1 มกราคม 2570 ถึงวันที่ 31 ธันวาคม 2570 จำนวน 4 คน เลขที่ หจฟอ-ห.(จ.) 24/2569 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "09/11/2569",
-   "date_end": "",
-   "budget": 1513255.2,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109356480&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
-   "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "ประชาสัมพันธ์"
-   ],
-   "score": 3,
-   "fit": "น่าสนใจ",
-   "hits": [
-    "ประชาสัมพันธ์"
-   ]
-  },
-  {
    "pid": "69119316725",
    "dept": "การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย",
    "title": "ประกวดราคาจ้างบริการเพื่อทำงานประชาสัมพันธ์ ประจำปี 2570 โรงไฟฟ้าลำตะคองชลภาวัฒนา ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1148,25 +1090,6 @@
    ]
   },
   {
-   "pid": "69119448941",
-   "dept": "สำนักงานการวิจัยแห่งชาติ",
-   "title": "ประกวดราคาจ้างจัดงาน วันนักประดิษฐ์ ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "25/11/2569",
-   "date_end": "30/11/2569",
-   "budget": 12900000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119448941",
-   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
-   "matched_keywords": [
-    "จัดงาน"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดงาน"
-   ]
-  },
-  {
    "pid": "69109355628",
    "dept": "สถาบันส่งเสริมศิลปหัตถกรรมไทย (องค์การมหาชน)",
    "title": "ประกวดราคาจ้างดำเนินการจัดงานอัตลักษณ์แห่งสยาม ครั้งที่ 18 ภายใต้โครงการจัดงานแสดงสินค้า ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1176,25 +1099,6 @@
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109355628&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "จัดงาน"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดงาน"
-   ]
-  },
-  {
-   "pid": "69119432881",
-   "dept": "เทศบาลนครเชียงใหม่",
-   "title": "ประกวดราคาจ้างจ้างเหมาจัดงานพิธี เปิด-ปิด การแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย รอบชิงชนะเลิศ ระดับประเทศ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "25/11/2569",
-   "date_end": "30/11/2569",
-   "budget": 10000000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119432881",
-   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดงาน"
    ],
@@ -1365,25 +1269,6 @@
    "budget": 6000000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119476539",
-   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
-   "matched_keywords": [
-    "จัดกิจกรรม"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดกิจกรรม"
-   ]
-  },
-  {
-   "pid": "69119447120",
-   "dept": "บริษัท ธนารักษ์พัฒนาสินทรัพย์ จำกัด",
-   "title": "ประกวดราคาจ้างงานจ้างจัดกิจกรรม GovComplex Green City Fun Run 2027 เมืองสีเขียว คาร์บอนต่ำ ศูนย์ราชการเฉลิมพระเกียรติ ๘๐ พรรษา ๕ ธันวาคม ๒๕๕๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "25/11/2569",
-   "date_end": "30/11/2569",
-   "budget": 6000000.0,
-   "status": "ยกเลิกโครงการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119447120",
    "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดกิจกรรม"
@@ -1984,25 +1869,6 @@
    ]
   },
   {
-   "pid": "69119070006",
-   "dept": "องค์การบริหารส่วนจังหวัดนครราชสีมา",
-   "title": "ประกวดราคาจ้างจ้างเหมาจัดงานตามโครงการส่งเสริมการท่องเที่ยว กิจกรรมส่งเสริมการท่องเที่ยว คัลเลอร์ฟูล บอลลูน แฟนตาซี (Colorful balloon Fantasy) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "09/11/2569",
-   "date_end": "",
-   "budget": 2000000.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119070006&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
-   "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "จัดงาน"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดงาน"
-   ]
-  },
-  {
    "pid": "69089456511",
    "dept": "สำนักงานคณะกรรมการส่งเสริมการลงทุน",
    "title": "ประกวดราคาจ้างจัดทำและปรับปรุงข้อมูลเพื่อเผยแพร่บนเว็บไซต์ www.boi.go.th ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2231,25 +2097,6 @@
    ]
   },
   {
-   "pid": "69119152763",
-   "dept": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า",
-   "title": "ประกวดราคาจ้างเหมาบริการจัดกิจกรรมทัศนศึกษาแหล่งเรียนรู้นอกห้องเรียน และพัฒนาคุณธรรม จริยธรรม นักเรียนระดับชั้นมัธยมศึกษาปีที่ 4-6 ประจำปีการศึกษา 2569 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "09/11/2569",
-   "date_end": "",
-   "budget": 1118040.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119152763&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
-   "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "จัดกิจกรรม"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดกิจกรรม"
-   ]
-  },
-  {
    "pid": "69109406102",
    "dept": "คณะแพทยศาสตร์ศิริราชพยาบาล มหาวิทยาลัยมหิดล",
    "title": "ประกวดราคาจ้างจัดงานพระราชทานเพลิงศพ จำนวน 1 งาน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2399,25 +2246,6 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
-   ]
-  },
-  {
-   "pid": "69109391618",
-   "dept": "จังหวัดนครศรีธรรมราช",
-   "title": "ประกวดราคาจ้างจ้างเหมาบริการจัดกิจกรรมสวดมนต์ข้ามปีบูชาพระบรมธาตุ ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
-   "date": "09/11/2569",
-   "date_end": "",
-   "budget": 861700.0,
-   "status": "ระหว่างดำเนินการ",
-   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109391618&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
-   "announce_type": "ประกาศเชิญชวน",
-   "matched_keywords": [
-    "จัดกิจกรรม"
-   ],
-   "score": 2,
-   "fit": "เกี่ยวข้องน้อย",
-   "hits": [
-    "จัดกิจกรรม"
    ]
   },
   {
