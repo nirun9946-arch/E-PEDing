@@ -1,10 +1,10 @@
 {
- "fetched_at": "02/12/2569 02:49",
+ "fetched_at": "02/12/2569 10:55",
  "range": {
   "from": "11/11/2569",
   "to": "02/12/2569"
  },
- "total": 127,
+ "total": 129,
  "requests": 33,
  "items": [
   {
@@ -462,6 +462,26 @@
    "hits": [
     "ประชาสัมพันธ์",
     "เผยแพร่"
+   ]
+  },
+  {
+   "pid": "69129006628",
+   "dept": "สำนักงานปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม กองทุนพัฒนาผู้ประกอบการเทคโนโลยีและนวัตกรรม",
+   "title": "ประกวดราคาจ้างจ้างเหมาจัดกิจกรรม Roadshow สร้างการรับรู้ และเชิญชวนผู้ประกอบการเข้ารับการสนับสนุนจาก TED Fund ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "02/12/2569",
+   "date_end": "",
+   "budget": 4000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129006628&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 5,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "จัดกิจกรรม",
+    "สร้างการรับรู้"
    ]
   },
   {
@@ -992,6 +1012,25 @@
    "budget": 2650000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119558844&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69119481149",
+   "dept": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+   "title": "ประกวดราคาจ้างวางแผนด้านการสื่อสารและประชาสัมพันธ์แบบบูรณาการ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "02/12/2569",
+   "date_end": "",
+   "budget": 2500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119481149&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์"
