@@ -1,12 +1,41 @@
 {
- "fetched_at": "03/12/2569 07:57",
+ "fetched_at": "03/12/2569 15:38",
  "range": {
   "from": "12/11/2569",
   "to": "03/12/2569"
  },
- "total": 126,
+ "total": 133,
  "requests": 33,
  "items": [
+  {
+   "pid": "69109378103",
+   "dept": "สำนักงานหลักประกันสุขภาพแห่งชาติ",
+   "title": "ประกวดราคาจ้างผลิตและเผยแพร่สกู๊ปข่าว บทความ และรายการออนไลน์ เพื่อสร้างการรับรู้เรื่องสิทธิ การเข้ารับบริการ และการคุ้มครองสิทธิในระบบหลักประกันสุขภาพแห่งชาติ ผ่านสื่อออนไลน์และสื่อโทรทัศน์ ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 1000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109378103&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่",
+    "โทรทัศน์",
+    "สื่อออนไลน์",
+    "สกู๊ป"
+   ],
+   "score": 25,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "สื่อโทรทัศน์",
+    "โทรทัศน์",
+    "เผยแพร่",
+    "สกู๊ป",
+    "รายการ",
+    "สื่อออนไลน์",
+    "ข่าว",
+    "สร้างการรับรู้"
+   ]
+  },
   {
    "pid": "69109377077",
    "dept": "สำนักงานหลักประกันสุขภาพแห่งชาติ",
@@ -923,6 +952,44 @@
    ]
   },
   {
+   "pid": "69099527442",
+   "dept": "สำนักงานคณะกรรมการส่งเสริมการลงทุน",
+   "title": "ประกวดราคาจ้างเหมาประชาสัมพันธ์ด้านเศรษฐกิจและการลงทุนในประเทศไทย (ในประเทศ) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "09/12/2569",
+   "budget": 4500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69099527442",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69119540693",
+   "dept": "กรุงเทพมหานคร",
+   "title": "ประกวดราคาจ้างจ้างเหมาดำเนินการกิจกรรมประชาสัมพันธ์เมืองยั่งยืน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "09/12/2569",
+   "budget": 4000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119540693",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
    "pid": "69119300188",
    "dept": "สำนักงานกองทุนหมู่บ้านและชุมชนเมืองแห่งชาติ",
    "title": "ประกวดราคาจ้างโครงการสื่อสร้างสรรค์และการประชาสัมพันธ์ออนไลน์กองทุนหมู่บ้านและชุมชนเมืองแห่งชาติ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1282,6 +1349,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69119432881",
+   "dept": "เทศบาลนครเชียงใหม่",
+   "title": "ประกวดราคาจ้างจ้างเหมาจัดงานพิธี เปิด-ปิด การแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย รอบชิงชนะเลิศ ระดับประเทศ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 10000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119432881&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
    ]
   },
   {
@@ -1741,6 +1827,25 @@
    ]
   },
   {
+   "pid": "69119545160",
+   "dept": "การท่าเรือแห่งประเทศไทย",
+   "title": "ประกวดราคาจ้างจัดงานวันคล้ายวันสถาปนา ท่าเรือแหลมฉบัง ครบรอบ 36 ปี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "09/12/2569",
+   "budget": 3000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119545160",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69119207401",
    "dept": "จังหวัดนนครราชสีมา",
    "title": "ประกวดราคาจ้างสำหรับจ้างงานโครงการส่งเสริมการพัฒนาจังหวัดนครราชสีมาแบบบูรณาการ กิจกรรมหลัก พัฒนาด้านการท่องเที่ยวและบริการ กิจกรรมย่อย จัดกิจกรรมน้อมรำลึกสมเด็จพระนเรศวรมหาราชกู้แผ่นดิน ประจำปี พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1975,7 +2080,7 @@
    "date": "23/11/2569",
    "date_end": "",
    "budget": 2000000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119359195&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -2146,7 +2251,7 @@
    "date": "12/11/2569",
    "date_end": "",
    "budget": 1496250.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119205046&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -2165,7 +2270,7 @@
    "date": "24/11/2569",
    "date_end": "",
    "budget": 1429450.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119209529&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -2213,6 +2318,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "เผยแพร่"
+   ]
+  },
+  {
+   "pid": "69119382583",
+   "dept": "จังหวัดชัยนาท",
+   "title": "ประกวดราคาจ้างจัดงานมหกรรมเดินป่าเขาราวเทียน Hankha Festival 2027 กิจกรรมหลักส่งเสริมกิจกรรมการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์ ตามโครงการส่งเสริมกิจกรรมท่องเที่ยวและเชื่อมโยงเส้นทางท่องเที่ยว ภายใต้โครงการตามแผนปฏิบัติราชการประจำปีของจังหวัด ประจำปีงบประมาณ พ.ศ. 2570 (งบพัฒนาจังหวัด) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 1102500.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119382583&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
    ]
   },
   {
@@ -2479,6 +2603,27 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69099707701",
+   "dept": "สำนักงานประชาสัมพันธ์ที่ ๕",
+   "title": "ประกวดราคาซื้อจัดซื้อและปรับปรุงอุปกรณ์ผลิตรายการโทรทัศน์/รายการข่าว นอกสถานที่ ส่วนบริหารกิจการโทรทัศน์ ภาคใต้ จังหวัดสุราษฎร์ธานี ตำบลขุนทะเล อำเภอเมืองสุราษฎร์ธานี จังหวัดสุราษฎร์ธานี 1 ชุด ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 3895000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69099707701&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "โทรทัศน์"
+   ],
+   "score": 1,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "โทรทัศน์",
+    "รายการ",
+    "ข่าว"
    ]
   }
  ]
