@@ -1,10 +1,10 @@
 {
- "fetched_at": "03/12/2569 15:38",
+ "fetched_at": "03/12/2569 18:58",
  "range": {
   "from": "12/11/2569",
   "to": "03/12/2569"
  },
- "total": 133,
+ "total": 137,
  "requests": 33,
  "items": [
   {
@@ -1827,6 +1827,25 @@
    ]
   },
   {
+   "pid": "69119096564",
+   "dept": "สถาบันวิจัยและพัฒนาอัญมณีและเครื่องประดับแห่งชาติ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างเหมาบริการผู้ดำเนินการจัดนิทรรศการเครื่องประดับ ในงานแสดงสินค้าอัญมณีและเครื่องประดับ ครั้งที่ 75 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 3200000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119096564&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "นิทรรศการ"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "นิทรรศการ"
+   ]
+  },
+  {
    "pid": "69119545160",
    "dept": "การท่าเรือแห่งประเทศไทย",
    "title": "ประกวดราคาจ้างจัดงานวันคล้ายวันสถาปนา ท่าเรือแหลมฉบัง ครบรอบ 36 ปี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2036,6 +2055,25 @@
    ]
   },
   {
+   "pid": "69119494601",
+   "dept": "คณะสัตวแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+   "title": "ประกวดราคาจ้างเหมาจัดนิทรรศการและประชุมวิชาการ (Chula Dairy Conference and Expo 2027 by AIC Chula Saraburi) จำนวน 1 งาน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 2500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119494601&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "นิทรรศการ"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "นิทรรศการ"
+   ]
+  },
+  {
    "pid": "69119436831",
    "dept": "จังหวัดนครสวรรค์",
    "title": "ประกวดราคาจ้างจัดงานประเพณีแห่เจ้าพ่อเจ้าแม่ปากน้ำโพ ตามโครงการพัฒนาและส่งเสริมด้านการท่องเที่ยว การค้า การลงทุน และโลจิสติกส์ กิจกรรมหลักส่งเสริมการจัดงานประเพณีแห่เจ้าพ่อเจ้าแม่ จังหวัดนครสวรรค์ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2128,6 +2166,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69119407603",
+   "dept": "สำนักงานปลัดกระทรวงวัฒนธรรม",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมเทิดทูนสถาบันพระมหากษัตริย์และพระบรมวงศานุวงศ์ ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "",
+   "budget": 1811000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119407603&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -2463,6 +2520,25 @@
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119218256&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129073958",
+   "dept": "กรมบังคับคดี",
+   "title": "ประกวดราคาจ้างจัดงานโครงการขับเคลื่อนเศรษฐกิจผ่านการขายทอดตลาดของกรมบังคับคดี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "03/12/2569",
+   "date_end": "09/12/2569",
+   "budget": 863000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129073958",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดงาน"
    ],
