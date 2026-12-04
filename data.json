@@ -1,10 +1,10 @@
 {
- "fetched_at": "04/12/2569 10:33",
+ "fetched_at": "04/12/2569 22:38",
  "range": {
   "from": "13/11/2569",
   "to": "04/12/2569"
  },
- "total": 131,
+ "total": 148,
  "requests": 33,
  "items": [
   {
@@ -34,6 +34,30 @@
     "สื่อออนไลน์",
     "ข่าว",
     "สร้างการรับรู้"
+   ]
+  },
+  {
+   "pid": "69119180163",
+   "dept": "สำนักงานคณะกรรมการป้องกันและปราบปรามยาเสพติด",
+   "title": "ประกวดราคาจ้างโครงการผลิตและเผยแพร่ประชาสัมพันธ์ผ่านสื่อออนไลน์ ในรูปแบบวิดีโอพอดแคสต์ (Podcast) ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119180163&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์",
+    "เผยแพร่",
+    "สื่อออนไลน์"
+   ],
+   "score": 10,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "ประชาสัมพันธ์",
+    "เผยแพร่",
+    "สื่อออนไลน์",
+    "วิดีโอ"
    ]
   },
   {
@@ -476,6 +500,26 @@
    ]
   },
   {
+   "pid": "69119525663",
+   "dept": "กรมการค้าต่างประเทศ",
+   "title": "ประกวดราคาจ้างการจัดกิจกรรมภายใต้โครงการสร้างภาพลักษณ์และการตระหนักรู้สินค้านวัตกรรมข้าวและพืชเศรษฐกิจหลักไทยสู่ตลาดโลก ในงานแสดงสินค้านานาชาติในภูมิภาคอเมริกาเหนือ/ออสเตรเลียและโอเชียเนีย งาน Natural Products Expo West 2027 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 1146000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119525663",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 5,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "จัดกิจกรรม",
+    "ภาพลักษณ์"
+   ]
+  },
+  {
    "pid": "69119347834",
    "dept": "มหาวิทยาลัยนวมินทราธิราช",
    "title": "ประกวดราคาจ้างจัดทำวิดีทัศน์ให้ความรู้ ประชาสัมพันธ์ผลงานหรือกิจกรรมต่างๆ และเผยแพร่ศิลปวัฒนธรรม ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -536,6 +580,25 @@
    "hits": [
     "จัดกิจกรรม",
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69119416088",
+   "dept": "สำนักงานคณะกรรมการอาหารและยา",
+   "title": "ประกวดราคาจ้างผลิตสื่อสนับสนุนการดำเนินงานของเครือข่ายรอบรู้ด้านผลิตภัณฑ์สุขภาพโรงเรียน อย.น้อย ชุมชนบวร.ร. และผู้สูงอายุ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 2650360.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119416088",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ผลิตสื่อ"
+   ],
+   "score": 4,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ผลิตสื่อ"
    ]
   },
   {
@@ -659,6 +722,27 @@
    "hits": [
     "จัดกิจกรรม",
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69119500679",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างรวบรวมข้อมูลผลการจัดกิจกรรมสร้างสรรค์เพื่อเผยแพร่ผลงานผู้ประกอบการสร้างสรรค์และสร้างโอกาสทางธุรกิจ ภายใต้แนวคิด ๕ Senses of Thai Creative SMEs ใน ๔ ภูมิภาค ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 1000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119500679&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่",
+    "จัดกิจกรรม"
+   ],
+   "score": 4,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "เผยแพร่",
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -880,6 +964,25 @@
    ]
   },
   {
+   "pid": "69129058007",
+   "dept": "สำนักงานประชาสัมพันธ์ที่ ๖",
+   "title": "ประกวดราคาจ้างปรับปรุงห้องส่งโทรทัศน์และอุปกรณ์ส่วนควบ ส่วนบริหารกิจการโทรทัศน์ ภาคใต้ จังหวัดสงขลา ตำบลหาดใหญ่ อำเภอหาดใหญ่ จังหวัดสงขลา 1 ระบบ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 4035000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129058007",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "โทรทัศน์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "โทรทัศน์"
+   ]
+  },
+  {
    "pid": "69119540693",
    "dept": "กรุงเทพมหานคร",
    "title": "ประกวดราคาจ้างจ้างเหมาดำเนินการกิจกรรมประชาสัมพันธ์เมืองยั่งยืน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -976,6 +1079,25 @@
    ]
   },
   {
+   "pid": "69129049897",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างบริหารจัดการภาพรวมสื่อสารและประชาสัมพันธ์เพื่อส่งเสริมแบรนด์เมือง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 2600000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129049897",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
    "pid": "69119481149",
    "dept": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
    "title": "ประกวดราคาจ้างวางแผนด้านการสื่อสารและประชาสัมพันธ์แบบบูรณาการ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1014,6 +1136,25 @@
    ]
   },
   {
+   "pid": "69129047427",
+   "dept": "จังหวัดหนองบัวลำภู",
+   "title": "ประกวดราคาจ้างโครงการพัฒนาศักยภาพการค้าการลงทุนเพื่อเพิ่มขีดความสามารถในการแข่งขัน กิจกรรมหลักส่งเสริมการประชาสัมพันธ์สินค้าและผลิตภัณฑ์หนองบัวลำภู กิจกรรมย่อยแพรพรรณลุ่มภูสู่สากล 2027 ระดับจังหวัด ครั้งที่ 2 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 2360000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129047427",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
    "pid": "69109321385",
    "dept": "จังหวัดอ่างทอง",
    "title": "ประกวดราคาจ้างประชาสัมพันธ์และการตลาดเพื่อการท่องเที่ยว กิจกรรมหลักการท่องเที่ยวอย่างสร้างสรรค์ กิจกรรมย่อย Angthong Countdown Festival ๒๐๒๗ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1022,6 +1163,25 @@
    "budget": 2000000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109321385&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69129092211",
+   "dept": "โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี)",
+   "title": "ประกวดราคาจ้างจ้างติดตั้งระบบเสียงประชาสัมพันธ์บริเวณโรงเรียน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 1800000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129092211&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์"
@@ -1060,6 +1220,25 @@
    "budget": 1442065.54,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119316725&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69119033489",
+   "dept": "กรมการท่องเที่ยว",
+   "title": "ประกวดราคาจ้างดำเนินการประชาสัมพันธ์ชุมชนและโฮมสเตย์ที่ได้รับมาตรฐาน ภายใต้โครงการส่งเสริมและพัฒนาศักยภาพเพื่อยกระดับชุมชนเพื่อเข้าสู่มาตรฐาน ประจำปีงบประมาณ พ.ศ. ๒๕๗๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 1200000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119033489&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์"
@@ -1175,6 +1354,25 @@
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119409612&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69119515846",
+   "dept": "สำนักงานเศรษฐกิจอุตสาหกรรม",
+   "title": "ประกวดราคาจ้างโครงการประชาสัมพันธ์สำนักงานเศรษฐกิจอุตสาหกรรม ประจำปีงบประมาณ พ.ศ. ๒๕๗๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 688100.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119515846",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "ประชาสัมพันธ์"
    ],
@@ -1622,6 +1820,25 @@
    ]
   },
   {
+   "pid": "69119536168",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมส่งเสริมการฝึกงานเพื่อยกระดับทักษะผู้ประกอบการและแรงงานสร้างสรรค์ท้องถิ่น ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 4300000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119536168&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
    "pid": "69129015911",
    "dept": "เทศบาลนครเชียงราย",
    "title": "ประกวดราคาจ้างโครงการจัดงานเทศกาลดนตรีส่งท้ายปีเก่าต้อนรับปีใหม่ พ.ศ. ๒๕๗๐ (Countdown ๒๐๒๗) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1733,6 +1950,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "นิทรรศการ"
+   ]
+  },
+  {
+   "pid": "69129055263",
+   "dept": "จังหวัดกาญจนบุรี",
+   "title": "ประกวดราคาจ้างจ้างเหมาดำเนินกิจกรรมการจัดงาน เทศกาลดนตรีและวัฒนธรรมคนโสดคนเหงาขึ้นเขาแก่งเรียง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 3000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129055263",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
    ]
   },
   {
@@ -2002,6 +2238,25 @@
    ]
   },
   {
+   "pid": "69119434942",
+   "dept": "จังหวัดระยอง",
+   "title": "ประกวดราคาจ้างโครงการพัฒนาการท่องเที่ยวเพื่อยกระดับเข้าสู่ความเป็นสากล กิจกรรม ส่งเสริมการท่องเที่ยวจังหวัดระยอง กิจกรรมย่อย การจัดงานสืบสานตำนานเมืองเก่า 4 แห่ง (บ้านค่าย เมืองแกลง บ้านฉางและยมจินดา) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 2060000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119434942",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69119458334",
    "dept": "กรมทรัพย์สินทางปัญญา",
    "title": "ประกวดราคาจ้างเผยแพร่สินค้า GI ผ่านบุคคลที่มีชื่อเสียง ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2018,6 +2273,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "เผยแพร่"
+   ]
+  },
+  {
+   "pid": "69129048742",
+   "dept": "สำนักงานคณะกรรมการกำกับกิจการพลังงาน",
+   "title": "ประกวดราคาจ้างโครงการจัดกิจกรรมสัมพันธ์ ERC RUN 2027 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129048742&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -2173,6 +2447,25 @@
    ]
   },
   {
+   "pid": "69109117222",
+   "dept": "สำนักงานกิจการยุติธรรม",
+   "title": "ประกวดราคาจ้างเหมาบริการระบบสื่อการเรียนรู้ เพื่อเผยแพร่องค์ความรู้ทางกฎหมายและกระบวนการยุติธรรม (ห้องเรียนกระบวนการยุติธรรม) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 1663600.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109117222&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "เผยแพร่"
+   ]
+  },
+  {
    "pid": "69119179089",
    "dept": "โรงเรียนเบญจมราชูทิศ",
    "title": "ประกวดราคาจ้างจัดกิจกรรมศึกษาแหล่งเรียนรู้ต่างประเทศ (Study Tour) ณ สาธารณรัฐจีน (ไต้หวัน) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2239,6 +2532,25 @@
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119341518&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69119023596",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมฝึกอบรมระยะสั้นหลักสูตรพัฒนาทักษะการบริหารจัดการทรัพย์สินทางปัญญาทางดนตรีและธุรกิจ (CEA Music Lab Master Class) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "11/12/2569",
+   "budget": 1300000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69119023596",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดกิจกรรม"
    ],
@@ -2512,6 +2824,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129083207",
+   "dept": "โรงเรียนหาดใหญ่รัฐประชาสรรค์",
+   "title": "ประกวดราคาจ้างจ้างเหมาบริการจัดกิจกรรม Language and Culture Exchange 2027 ณ เมืองเซี่ยงไฮ้ สาธารณรัฐประชาชนจีน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "04/12/2569",
+   "date_end": "",
+   "budget": 642000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129083207&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
