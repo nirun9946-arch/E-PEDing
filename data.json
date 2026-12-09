@@ -1,10 +1,10 @@
 {
- "fetched_at": "09/12/2569 04:34",
+ "fetched_at": "09/12/2569 22:22",
  "range": {
   "from": "18/11/2569",
   "to": "09/12/2569"
  },
- "total": 137,
+ "total": 143,
  "requests": 33,
  "items": [
   {
@@ -126,6 +126,27 @@
    ]
   },
   {
+   "pid": "69129145010",
+   "dept": "สำนักงานปลัดกระทรวงวัฒนธรรม",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมมหกรรมส่งเสริมชุดไทยพระราชนิยม ภายใต้โครงการส่งเสริมและสร้างการรับรู้ทางวัฒนธรรมและภาพลักษณ์ความเป็นไทย ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "15/12/2569",
+   "budget": 200000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129145010",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 8,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "จัดกิจกรรม",
+    "ภาพลักษณ์",
+    "สร้างการรับรู้"
+   ]
+  },
+  {
    "pid": "69109366943",
    "dept": "สำนักงานปลัดกระทรวงพาณิชย์",
    "title": "ประกวดราคาจ้างจัดกิจกรรมส่งเสริมภาพลักษณ์และประชาสัมพันธ์ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -145,6 +166,27 @@
     "ประชาสัมพันธ์",
     "จัดกิจกรรม",
     "ภาพลักษณ์"
+   ]
+  },
+  {
+   "pid": "69119040535",
+   "dept": "สำนักงานประชาสัมพันธ์ที่ 6",
+   "title": "ประกวดราคาจ้างปรับปรุงรถผลิตรายการถ่ายทอดสดและเชื่อมโยงสัญญาณ ส่วนบริหารกิจการโทรทัศน์ภาคใต้ อำเภอหาดใหญ่ จังหวัดสงขลา 1 ระบบ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "",
+   "budget": 8075000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119040535&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "โทรทัศน์"
+   ],
+   "score": 8,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "โทรทัศน์",
+    "รายการ",
+    "ถ่ายทอดสด"
    ]
   },
   {
@@ -860,7 +902,7 @@
    "date": "26/11/2569",
    "date_end": "",
    "budget": 3750000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119449699&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -1336,7 +1378,7 @@
    "date": "03/12/2569",
    "date_end": "",
    "budget": 10000000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119432881&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -1441,6 +1483,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129013605",
+   "dept": "บริษัท ท่าอากาศยานไทย จำกัด (มหาชน)",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมสานสัมพันธ์และขอบคุณหน่วยงานที่เกี่ยวข้องที่ปฏิบัติงาน ณ ท่าอากาศยานสุวรรณภูมิ ประจำปี ๒๕๗๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "",
+   "budget": 7326631.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129013605&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -1849,7 +1910,7 @@
    "date": "27/11/2569",
    "date_end": "",
    "budget": 3000000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119340876&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -2071,6 +2132,25 @@
    ]
   },
   {
+   "pid": "69129150583",
+   "dept": "กรุงเทพมหานคร",
+   "title": "ประกวดราคาจ้างค่าใช้จ่ายในการจัดกิจกรรมการประกวดขับร้องเพลงพระราชนิพนธ์ของพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "25/12/2569",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129150583",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
    "pid": "69119458334",
    "dept": "กรมทรัพย์สินทางปัญญา",
    "title": "ประกวดราคาจ้างเผยแพร่สินค้า GI ผ่านบุคคลที่มีชื่อเสียง ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2277,6 +2357,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "เผยแพร่"
+   ]
+  },
+  {
+   "pid": "69129073948",
+   "dept": "มหาวิทยาลัยธรรมศาสตร์ ศูนย์รังสิต",
+   "title": "ประกวดราคาจ้างจ้างเหมาบริการจัดกิจกรรมสัมมนาเครือข่ายการให้บริการการศึกษาและระบบทะเบียนการศึกษาทั่วประเทศ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "",
+   "budget": 1600000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129073948&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -2600,6 +2699,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69129100701",
+   "dept": "กรมส่งเสริมการค้าระหว่างประเทศ",
+   "title": "ประกวดราคาจ้างโครงการดำเนินการจัดทำ จัดพิมพ์ และเผยแพร่นิตยสาร THINK TRADE THINK DITP ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "09/12/2569",
+   "date_end": "15/12/2569",
+   "budget": 700000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129100701",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "เผยแพร่"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "เผยแพร่"
    ]
   },
   {
