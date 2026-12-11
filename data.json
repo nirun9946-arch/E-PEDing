@@ -1,5 +1,5 @@
 {
- "fetched_at": "11/12/2569 06:46",
+ "fetched_at": "11/12/2569 09:52",
  "range": {
   "from": "20/11/2569",
   "to": "11/12/2569"
@@ -1751,7 +1751,7 @@
    "date": "30/11/2569",
    "date_end": "",
    "budget": 2800000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119024615&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
