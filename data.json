@@ -1,10 +1,10 @@
 {
- "fetched_at": "15/12/2569 10:06",
+ "fetched_at": "15/12/2569 13:59",
  "range": {
   "from": "24/11/2569",
   "to": "15/12/2569"
  },
- "total": 117,
+ "total": 119,
  "requests": 33,
  "items": [
   {
@@ -463,6 +463,26 @@
    "hits": [
     "จัดกิจกรรม",
     "สื่อมวลชน"
+   ]
+  },
+  {
+   "pid": "69119525663",
+   "dept": "กรมการค้าต่างประเทศ",
+   "title": "ประกวดราคาจ้างการจัดกิจกรรมภายใต้โครงการสร้างภาพลักษณ์และการตระหนักรู้สินค้านวัตกรรมข้าวและพืชเศรษฐกิจหลักไทยสู่ตลาดโลก ในงานแสดงสินค้านานาชาติในภูมิภาคอเมริกาเหนือ/ออสเตรเลียและโอเชียเนีย งาน Natural Products Expo West 2027 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "15/12/2569",
+   "date_end": "",
+   "budget": 1146000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119525663&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 5,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "จัดกิจกรรม",
+    "ภาพลักษณ์"
    ]
   },
   {
@@ -1053,6 +1073,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129145670",
+   "dept": "จังหวัดตราด โดยอุทยานแห่งชาติหมู่เกาะช้าง จังหวัดตราด",
+   "title": "ประกวดราคาจ้างเหมาจัดกิจกรรมโครงการเทศกาลดนตรี SZENSE MUSIC FESTIVAL - KOH CHANG 2027 ดนตรีเพื่อคนทั้งมวล ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "15/12/2569",
+   "date_end": "",
+   "budget": 15000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129145670&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
