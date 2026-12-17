@@ -1,10 +1,10 @@
 {
- "fetched_at": "17/12/2569 02:38",
+ "fetched_at": "17/12/2569 15:48",
  "range": {
   "from": "26/11/2569",
   "to": "17/12/2569"
  },
- "total": 110,
+ "total": 117,
  "requests": 33,
  "items": [
   {
@@ -203,6 +203,28 @@
    "budget": 4000000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129193931&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม"
+   ],
+   "score": 8,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม",
+    "ภาพลักษณ์"
+   ]
+  },
+  {
+   "pid": "69109366720",
+   "dept": "จังหวัดลพบุรี",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมส่งเสริมการท่องเที่ยวด้วยกีฬา ลพบุรีเจ็ตสกี โครงการสร้างความเชื่อมั่นด้านภาพลักษณ์และประชาสัมพันธ์ส่งเสริมการตลาดด้านการท่องเที่ยว ตามแผนปฏิบัติราชการประจำปีของจังหวัดลพบุรี ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 1500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109366720&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์",
@@ -692,6 +714,25 @@
    ]
   },
   {
+   "pid": "69129103468",
+   "dept": "กรมส่งเสริมการค้าระหว่างประเทศ",
+   "title": "ประกวดราคาจ้างประชาสัมพันธ์งานแสดงสินค้า Bangkok RHVAC 2027 และ Bangkok E E 2027 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "22/12/2569",
+   "budget": 5000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129103468",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
    "pid": "69129058007",
    "dept": "สำนักงานประชาสัมพันธ์ที่ ๖",
    "title": "ประกวดราคาจ้างปรับปรุงห้องส่งโทรทัศน์และอุปกรณ์ส่วนควบ ส่วนบริหารกิจการโทรทัศน์ ภาคใต้ จังหวัดสงขลา ตำบลหาดใหญ่ อำเภอหาดใหญ่ จังหวัดสงขลา 1 ระบบ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1023,6 +1064,25 @@
    "budget": 688100.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119515846&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69109350713",
+   "dept": "เทศบาลนครนนทบุรี",
+   "title": "ประกวดราคาจ้างเหมาประชาสัมพันธ์ โครงการส่งเสริมกิจกรรมการท่องเที่ยวเชิงอนุรักษ์วัฒนธรรม ประจำปี ๒๕๗๐ (กองการท่องเที่ยวและกีฬา) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 573000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109350713&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์"
@@ -1433,6 +1493,25 @@
    ]
   },
   {
+   "pid": "69119545160",
+   "dept": "การท่าเรือแห่งประเทศไทย",
+   "title": "ประกวดราคาจ้างจัดงานวันคล้ายวันสถาปนา ท่าเรือแหลมฉบัง ครบรอบ 36 ปี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 3000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119545160&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69129055263",
    "dept": "จังหวัดกาญจนบุรี",
    "title": "ประกวดราคาจ้างจ้างเหมาดำเนินกิจกรรมการจัดงาน เทศกาลดนตรีและวัฒนธรรมคนโสดคนเหงาขึ้นเขาแก่งเรียง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1604,13 +1683,51 @@
    ]
   },
   {
+   "pid": "69129268669",
+   "dept": "กรมกิจการสตรีและสถาบันครอบครัว",
+   "title": "ประกวดราคาจ้างจัดงานมหกรรมครอบครัว พม. เชิงรุกทั่วไทย พลังรัก พลังสตรีและครอบครัว ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 2300000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129268669&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69119434942",
+   "dept": "จังหวัดระยอง",
+   "title": "ประกวดราคาจ้างโครงการพัฒนาการท่องเที่ยวเพื่อยกระดับเข้าสู่ความเป็นสากล กิจกรรม ส่งเสริมการท่องเที่ยวจังหวัดระยอง กิจกรรมย่อย การจัดงานสืบสานตำนานเมืองเก่า 4 แห่ง (บ้านค่าย เมืองแกลง บ้านฉางและยมจินดา) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 2060000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119434942&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69119492418",
    "dept": "จังหวัดสงขลา",
    "title": "ประกวดราคาจ้างโครงการเที่ยวสงขลา กินปลากะพง ๓ น้ำ ครั้งที่ ๕ จังหวัดสงขลา กิจกรรมจัดงานแสดงและจำหน่ายสินค้า ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
    "date": "08/12/2569",
    "date_end": "",
    "budget": 2050000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119492418&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -1916,6 +2033,25 @@
    "budget": 1305000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119341518&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69129035563",
+   "dept": "สำนักงานราชบัณฑิตยสภา",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมประกวดบอร์ดเกมสร้างสรรค์เพื่อการเรียนรู้ยุคใหม่ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 1200000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129035563&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "จัดกิจกรรม"
