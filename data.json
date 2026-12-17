@@ -1,10 +1,10 @@
 {
- "fetched_at": "17/12/2569 20:59",
+ "fetched_at": "17/12/2569 23:01",
  "range": {
   "from": "26/11/2569",
   "to": "17/12/2569"
  },
- "total": 124,
+ "total": 126,
  "requests": 33,
  "items": [
   {
@@ -1078,6 +1078,25 @@
    ]
   },
   {
+   "pid": "69129155473",
+   "dept": "จังหวัดตาก",
+   "title": "ประกวดราคาจ้างเหมากิจกรรมพัฒนาการท่องเที่ยวชุมชนเชิงสร้างสรรค์ สวรรค์บนดิน ถิ่นพระเจ้าตาก ตามโครงการส่งเสริมและประชาสัมพันธ์การท่องเที่ยวชุมชน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 1015500.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129155473&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
    "pid": "69129062008",
    "dept": "สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล",
    "title": "ประกวดราคาจ้างประชาสัมพันธ์และสร้างความตระหนักรู้เกี่ยวกับพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1892,6 +1911,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129152747",
+   "dept": "จังหวัดลำพูน",
+   "title": "ประกวดราคาจ้างเหมาจัดกิจกรรมยกระดับการท่องเที่ยวเชิงสร้างสรรค์เพื่อเศรษฐกิจยั่งยืน ลำพูนครีเอทีฟ เฟสติวัล 2570 ภายใต้โครงการส่งเสริมการท่องเที่ยวเชิงสร้างสรรค์ ตามแนวทาง Soft Power เพื่อเพิ่มมูลค่าทางเศรษฐกิจ ตามแผนปฏิบัติราชการประจำปีของจังหวัดลำพูน ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "17/12/2569",
+   "date_end": "",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129152747&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
