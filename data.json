@@ -1,10 +1,10 @@
 {
- "fetched_at": "20/12/2569 22:27",
+ "fetched_at": "21/12/2569 16:31",
  "range": {
-  "from": "29/11/2569",
-  "to": "20/12/2569"
+  "from": "30/11/2569",
+  "to": "21/12/2569"
  },
- "total": 115,
+ "total": 121,
  "requests": 33,
  "items": [
   {
@@ -32,6 +32,32 @@
     "สกู๊ป",
     "รายการ",
     "สื่อออนไลน์",
+    "ข่าว",
+    "สร้างการรับรู้"
+   ]
+  },
+  {
+   "pid": "69129084621",
+   "dept": "สำนักงานหลักประกันสุขภาพแห่งชาติ",
+   "title": "ประกวดราคาจ้างผลิตเผยแพร่ข่าว สกู๊ปข่าว และรายการสัมภาษณ์พิเศษ เพื่อสร้างการรับรู้ด้านหลักประกันสุขภาพผ่านสถานีโทรทัศน์ภายใต้การกำกับดูแลของรัฐ ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "",
+   "budget": 6000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129084621&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่",
+    "โทรทัศน์",
+    "สกู๊ป"
+   ],
+   "score": 17,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "โทรทัศน์",
+    "เผยแพร่",
+    "สกู๊ป",
+    "รายการ",
     "ข่าว",
     "สร้างการรับรู้"
    ]
@@ -221,6 +247,50 @@
    "budget": 4000000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129193931&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม"
+   ],
+   "score": 8,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม",
+    "ภาพลักษณ์"
+   ]
+  },
+  {
+   "pid": "69109366555",
+   "dept": "จังหวัดลพบุรี",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมแข่งขันวิ่งลพบุรีฮาล์ฟมาราธอน โครงการสร้างความเชื่อมั่นด้านภาพลักษณ์และประชาสัมพันธ์ส่งเสริมการตลาดด้านการท่องเที่ยว ตามแผนปฏิบัติราชการประจำปีของจังหวัดลพบุรี ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109366555&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม"
+   ],
+   "score": 8,
+   "fit": "เหมาะมาก",
+   "hits": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม",
+    "ภาพลักษณ์"
+   ]
+  },
+  {
+   "pid": "69109366641",
+   "dept": "จังหวัดลพบุรี",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมแข่งขันจักรยานแรลลี่เพื่อส่งเสริมการท่องเที่ยว โครงการสร้างความเชื่อมั่นด้านภาพลักษณ์และประชาสัมพันธ์ส่งเสริมการตลาดด้านการท่องเที่ยว ตามแผนปฏิบัติราชการประจำปีของจังหวัดลพบุรี ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "",
+   "budget": 1500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109366641&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์",
@@ -437,6 +507,27 @@
    "hits": [
     "จัดกิจกรรม",
     "ภาพลักษณ์"
+   ]
+  },
+  {
+   "pid": "69129271201",
+   "dept": "กรมส่งเสริมการค้าระหว่างประเทศ",
+   "title": "ประกวดราคาจ้างโครงการขับเคลื่อนการพัฒนาพาณิชย์อิเล็กทรอนิกส์ ผ่านการจัดทำข้อมูลสถานการณ์และแนวโน้มการค้าพาณิชย์อิเล็กทรอนิกส์ข้ามพรมแดนเพื่อส่งเสริมโอกาสของสินค้าไทย เผยแพร่ผ่านสื่อออนไลน์ประจำปีงบประมาณ ๒๕๗๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "24/12/2569",
+   "budget": 1000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129271201",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "เผยแพร่",
+    "สื่อออนไลน์"
+   ],
+   "score": 5,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "เผยแพร่",
+    "สื่อออนไลน์"
    ]
   },
   {
@@ -786,6 +877,25 @@
    "budget": 2650000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119558844&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์"
+   ]
+  },
+  {
+   "pid": "69129049897",
+   "dept": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+   "title": "ประกวดราคาจ้างบริหารจัดการภาพรวมสื่อสารและประชาสัมพันธ์เพื่อส่งเสริมแบรนด์เมือง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "",
+   "budget": 2600000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129049897&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "ประชาสัมพันธ์"
@@ -1981,7 +2091,7 @@
    "date": "04/12/2569",
    "date_end": "",
    "budget": 1305000.0,
-   "status": "ระหว่างดำเนินการ",
+   "status": "ยกเลิกประกาศเชิญชวน",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119341518&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
@@ -2143,6 +2253,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69129100701",
+   "dept": "กรมส่งเสริมการค้าระหว่างประเทศ",
+   "title": "ประกวดราคาจ้างโครงการดำเนินการจัดทำ จัดพิมพ์ และเผยแพร่นิตยสาร THINK TRADE THINK DITP ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "21/12/2569",
+   "date_end": "",
+   "budget": 700000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129100701&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "เผยแพร่"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "เผยแพร่"
    ]
   },
   {
