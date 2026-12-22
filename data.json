@@ -1,10 +1,10 @@
 {
- "fetched_at": "22/12/2569 16:27",
+ "fetched_at": "22/12/2569 21:48",
  "range": {
   "from": "01/12/2569",
   "to": "22/12/2569"
  },
- "total": 123,
+ "total": 129,
  "requests": 33,
  "items": [
   {
@@ -1171,6 +1171,25 @@
    ]
   },
   {
+   "pid": "69119120024",
+   "dept": "กรมการค้าภายใน",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมเชื่อมโยงขยายช่องทางการจำหน่ายผลิตภัณฑ์ชุมชน ปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "",
+   "budget": 15000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119120024&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
    "pid": "69129145670",
    "dept": "จังหวัดตราด โดยอุทยานแห่งชาติหมู่เกาะช้าง จังหวัดตราด",
    "title": "ประกวดราคาจ้างเหมาจัดกิจกรรมโครงการเทศกาลดนตรี SZENSE MUSIC FESTIVAL - KOH CHANG 2027 ดนตรีเพื่อคนทั้งมวล ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1418,6 +1437,25 @@
    ]
   },
   {
+   "pid": "69129143512",
+   "dept": "จังหวัดเลย",
+   "title": "ประกวดราคาจ้างจัดงานสีสันเมืองเลย (The Colors of LOEI) ตามโครงการการส่งเสริมการท่องเที่ยวและบริการ เพื่อเพิ่มขีดความสามารถในการแข่งขัน กิจกรรม ส่งเสริมการท่องเที่ยวเชิงสร้างสรรค์ งานสีสันเมืองเลย (The Color of LOEI) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "25/12/2569",
+   "budget": 5980000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129143512",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69129318013",
    "dept": "กรมการค้าภายใน",
    "title": "ประกวดราคาจ้างดำเนินการจัดงานมหกรรมธงฟ้าพัฒนาเศรษฐกิจไทยช่วยไทย ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1522,6 +1560,25 @@
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129015911&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129405619",
+   "dept": "สำนักงานเกษตรจังหวัดขอนแก่น",
+   "title": "ประกวดราคาจ้างจ้างเหมาจัดงาน Khon Kaen Roses Flowers Festival ภายใต้โครงการส่งเสริมและสร้างมูลค่าเพื่อเพิ่มภาคการเกษตรตาม BCG Model กิจกรรมพัฒนาสินค้าเกษตรที่มีศักยภาพเป็นเกษตรมูลค่าสูงจังหวัดขอนแก่น ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "25/12/2569",
+   "budget": 4000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129405619",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดงาน"
    ],
@@ -1719,6 +1776,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129368613",
+   "dept": "กรมการเปลี่ยนแปลงสภาพภูมิอากาศและสิ่งแวดล้อม",
+   "title": "ประกวดราคาจ้างจัดประชุมเผยแพร่สรุปผลการประชุมรัฐภาคีกรอบอนุสัญญาสหประชาชาติว่าด้วยการเปลี่ยนแปลงสภาพภูมิอากาศ สมัยที่ 31 (COP 31) และการประชุมอื่นที่เกี่ยวข้อง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "25/12/2569",
+   "budget": 2500000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129368613",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "เผยแพร่"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "เผยแพร่"
    ]
   },
   {
@@ -1988,6 +2064,25 @@
    ]
   },
   {
+   "pid": "69119553825",
+   "dept": "สำนักงานปลัดกระทรวงวัฒนธรรม",
+   "title": "ประกวดราคาจ้างโครงการส่งเสริมการทำการตลาดด้านการท่องเที่ยว จ้างเหมาจัดงานวันสร้างเมืองเพื่อเทิดพระเกียรติพระบาทสมเด็จพระนั่งเกล้าเจ้าอยู่หัว ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "",
+   "budget": 2000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119553825&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69129095315",
    "dept": "กรมกิจการสตรีและสถาบันครอบครัว",
    "title": "ประกวดราคาจ้างจัดงานวันสตรีสากล ประจำปี 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2034,6 +2129,25 @@
    "budget": 1811000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69119407603&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69129364230",
+   "dept": "จังหวัดชัยนาท",
+   "title": "ประกวดราคาจ้างจ้างเหมาจัดกิจกรรมงานมหกรรมหุ่นฟางนกและของดีศรีท้องถิ่นจังหวัดชัยนาท ประจำปีงบประมาณ พ.ศ.2570 จังหวัดชัยนาท ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "22/12/2569",
+   "date_end": "",
+   "budget": 1777000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129364230&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
    "announce_type": "ประกาศเชิญชวน",
    "matched_keywords": [
     "จัดกิจกรรม"
