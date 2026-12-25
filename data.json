@@ -1,10 +1,10 @@
 {
- "fetched_at": "25/12/2569 16:25",
+ "fetched_at": "25/12/2569 21:31",
  "range": {
   "from": "04/12/2569",
   "to": "25/12/2569"
  },
- "total": 116,
+ "total": 119,
  "requests": 33,
  "items": [
   {
@@ -1065,6 +1065,25 @@
    ]
   },
   {
+   "pid": "69129481601",
+   "dept": "จังหวัดกาญจนบุรี",
+   "title": "ประกวดราคาจ้างเหมาจัดงานเทิดพระเกียรติสมเด็จพระนเรศวรมหาราช ประจำปีงบประมาณ พ.ศ. 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "25/12/2569",
+   "date_end": "30/12/2569",
+   "budget": 10000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129481601",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69109078250",
    "dept": "กรมส่งเสริมการเรียนรู้",
    "title": "ประกวดราคาจ้างโครงการปรับปรุงนิทรรศการเมืองไฟฟ้า ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -1730,6 +1749,25 @@
    ]
   },
   {
+   "pid": "69129329632",
+   "dept": "จังหวัดสงขลา",
+   "title": "ประกวดราคาจ้างโครงการเที่ยวสงขลา กินปลากะพง ๓ น้ำ ครั้งที่ ๕ จังหวัดสงขลา กิจกรรมการจัดงานแสดงและจำหน่ายสินค้า ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "25/12/2569",
+   "date_end": "",
+   "budget": 2050000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129329632&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดงาน"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดงาน"
+   ]
+  },
+  {
    "pid": "69119492418",
    "dept": "จังหวัดสงขลา",
    "title": "ประกวดราคาจ้างโครงการเที่ยวสงขลา กินปลากะพง ๓ น้ำ ครั้งที่ ๕ จังหวัดสงขลา กิจกรรมจัดงานแสดงและจำหน่ายสินค้า ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2270,6 +2308,25 @@
    "budget": 600000.0,
    "status": "ระหว่างดำเนินการ",
    "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129412748",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
+   "pid": "69129444458",
+   "dept": "โรงเรียนศรียาภัย",
+   "title": "ประกวดราคาจ้างเหมาจัดกิจกรรมค่ายบูรณาการภาษาอังกฤษ คณิตศาสตร์และวิทยาศาสตร์ (EMS Camp) ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "25/12/2569",
+   "date_end": "30/12/2569",
+   "budget": 583200.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129444458",
    "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
    "matched_keywords": [
     "จัดกิจกรรม"
