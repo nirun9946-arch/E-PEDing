@@ -1,10 +1,10 @@
 {
- "fetched_at": "29/12/2569 03:18",
+ "fetched_at": "29/12/2569 16:57",
  "range": {
   "from": "08/12/2569",
   "to": "29/12/2569"
  },
- "total": 107,
+ "total": 114,
  "requests": 33,
  "items": [
   {
@@ -311,6 +311,27 @@
    "hits": [
     "ประชาสัมพันธ์",
     "สร้างการรับรู้"
+   ]
+  },
+  {
+   "pid": "69109415135",
+   "dept": "องค์การตลาดเพื่อเกษตรกร",
+   "title": "ประกวดราคาจ้างเหมาเอกชนจัดกิจกรรมประชาสัมพันธ์ส่งเสริมตลาดสินค้าเกษตรเมืองร้อนมูลค่าสูง สู่ตลาดโลก ประจำปี ๒๕๖๙ งาน FRUIT LOGISTICA 2027 ณ กรุงเบอร์ลิน สหพันธ์สาธารณรัฐเยอรมนี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 2850000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69109415135&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม"
+   ],
+   "score": 5,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "ประชาสัมพันธ์",
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -833,6 +854,25 @@
    ]
   },
   {
+   "pid": "69129456669",
+   "dept": "การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย",
+   "title": "ประกวดราคาจ้างผลิตภาพนิ่งและวีดิทัศน์กิจกรรมต่างๆ เพื่อการสื่อสารประจำปี 2570 เลขที่ หจก4. 80/2569 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 1700000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129456669&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "วีดิทัศน์"
+   ],
+   "score": 3,
+   "fit": "น่าสนใจ",
+   "hits": [
+    "วีดิทัศน์"
+   ]
+  },
+  {
    "pid": "69129231832",
    "dept": "สำนักงานปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม สำนักงานกองทุนพัฒนาผู้ประกอบการเทคโนโลยีและนวัตกรรม",
    "title": "ประกวดราคาจ้างเหมาจัดบูทประชาสัมพันธ์กองทุนฯ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -944,6 +984,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129144772",
+   "dept": "การนิคมอุตสาหกรรมแห่งประเทศไทย",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมส่งเสริมการตลาดเชิงรุก (Proactive Marketing in Industrial Estates and Industrial Port) ประจำปีงบประมาณ 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 17000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129144772&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -1191,6 +1250,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129309233",
+   "dept": "สำนักงานสลากกินแบ่งรัฐบาล",
+   "title": "ประกวดราคาจ้างจัดกิจกรรมสร้างความสัมพันธ์กับลูกค้าผู้ซื้อสลากกินแบ่งรัฐบาล (CRM) ประจำปี ๒๕๗๐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 5000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129309233&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
@@ -1973,6 +2051,25 @@
    ]
   },
   {
+   "pid": "69129434512",
+   "dept": "การท่าเรือแห่งประเทศไทย",
+   "title": "ประกวดราคาจ้างเหมาดำเนินการจัดกิจกรรมกอล์ฟกระชับมิตรสำหรับลูกค้าและผู้มีส่วนได้ส่วนเสียของท่าเรือแหลมฉบัง ประจำปีงบประมาณ 2570 ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "05/01/2570",
+   "budget": 1000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_2.jsp?tor_project_id=69129434512",
+   "announce_type": "ร่าง TOR/ร่างเอกสารประกวดราคา",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
+   ]
+  },
+  {
    "pid": "69129187879",
    "dept": "สำนักงานพัฒนาเศรษฐกิจจากฐานชีวภาพ (องค์การมหาชน)",
    "title": "ประกวดราคาจ้างจัดกิจกรรมเชื่อมโยงความหลากหลายแห่งชีวิต สู่การเพิ่มประสิทธิภาพการขับเคลื่อนเศรษฐกิจชีวภาพอย่างยั่งยืน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2011,6 +2108,25 @@
    ]
   },
   {
+   "pid": "69129330252",
+   "dept": "กรมส่งเสริมการค้าระหว่างประเทศ",
+   "title": "ประกวดราคาจ้างเหมาดำเนินการด้านนิทรรศการแสดงศักยภาพผู้ประกอบการงานแสดงสินค้าอัญมณีและเครื่องประดับครั้งที่ ๗๕ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 1000000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129330252&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "นิทรรศการ"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "นิทรรศการ"
+   ]
+  },
+  {
    "pid": "69129073958",
    "dept": "กรมบังคับคดี",
    "title": "ประกวดราคาจ้างจัดงานโครงการขับเคลื่อนเศรษฐกิจผ่านการขายทอดตลาดของกรมบังคับคดี ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
@@ -2027,6 +2143,25 @@
    "fit": "เกี่ยวข้องน้อย",
    "hits": [
     "จัดงาน"
+   ]
+  },
+  {
+   "pid": "69129427608",
+   "dept": "จังหวัดกาญจนบุรี",
+   "title": "ประกวดราคาจ้างเหมาจัดกิจกรรมเทศกาลความรักสันเขื่อนศรีนครินทร์ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+   "date": "29/12/2569",
+   "date_end": "",
+   "budget": 800000.0,
+   "status": "ระหว่างดำเนินการ",
+   "link": "https://process3.gprocurement.go.th/egp2procmainWeb/jsp/FPRO9951A_3.jsp?tor_project_id=69129427608&invite_templateType=D2&invite_announceFlag=A&invite_itemNo=0&invite_seqno=0&invite_methodId=16&intvite_docAnnounceType=D0&invite_announceId=",
+   "announce_type": "ประกาศเชิญชวน",
+   "matched_keywords": [
+    "จัดกิจกรรม"
+   ],
+   "score": 2,
+   "fit": "เกี่ยวข้องน้อย",
+   "hits": [
+    "จัดกิจกรรม"
    ]
   },
   {
